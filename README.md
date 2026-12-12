@@ -6,7 +6,7 @@
 
   <p>
     <a href="https://github.com/Zaiel666/WinCalendar/releases/latest">
-      <img src="https://img.shields.io/badge/下载最新版-v1.0.0%20Windows%20x64-00450D?style=for-the-badge" alt="下载最新版 v1.0.0" />
+      <img src="https://img.shields.io/badge/下载最新版-v1.0.1%20Windows%20x64-00450D?style=for-the-badge" alt="下载最新版 v1.0.1" />
     </a>
   </p>
 </div>
@@ -55,6 +55,10 @@
 ---
 
 ## 更新日志
+
+### v1.0.1 正式版 (2026-12-12)
+- **彻底修复桌面点击后任务栏日历冲突 Bug**：排除 Windows 桌面窗口（`Progman` / `WorkerW`）的全屏误判，无论当前焦点在桌面还是任意应用，点击任务栏时间均 100% 稳定拦截原生日历并呼出本软件。
+- **在线升级记忆安装路径**：一键升级时安装向导自动读取并保留用户上次选择的安装目录（如自定义 D 盘目录）。
 
 ### v1.0.0 正式版 (2026-12-12)
 - **内置自动检查与一键在线更新**：支持自动检测 GitHub Releases 新版本、SHA-256 完整性校验、自动下载并拉起一键安装向导无缝覆盖升级（保留全部设置与激活状态），同时内置蓝奏云国内高速备用入口。
