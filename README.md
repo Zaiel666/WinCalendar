@@ -15,9 +15,12 @@
 
 ## 下载安装
 
+- **国内高速直连下载（蓝奏云 · 免登录打开确认后下载）**：
+  - 单文件直达（v0.3.0）：https://wwami.lanzouq.com/iJPLl4jfy0pi （提取码：`cjrs`）
+  - 全部版本目录：https://wwami.lanzouq.com/b00eh6w59a （提取码：`eszt`）
 - **GitHub 官方发布页（v0.3.0 正式版，点进去确认后下载）**：
-  👉 https://github.com/Zaiel666/WinCalendar/releases/tag/v0.3.0
-- **系统要求**：Windows 10 / Windows 11（64 位，内置 WebView2 运行环境），安装包仅约 `17.6 MB`，绿色无捆绑，一键安装、支持在系统「已安装的应用」中无痕卸载。
+  - 👉 https://github.com/Zaiel666/WinCalendar/releases/tag/v0.3.0
+- **系统要求**：Windows 10 / Windows 11（64 位，内置 WebView2 运行环境），压缩包仅约 `11.3 MB`，绿色无捆绑，一键安装、支持在系统「已安装的应用」中无痕卸载。
 
 ---
 
