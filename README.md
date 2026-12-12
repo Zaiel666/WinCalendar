@@ -15,9 +15,8 @@
 
 ## 下载安装
 
-- **GitHub 官方下载（v0.3.0 正式版）**：
-  👉 [点击直接下载 WinCalendar_v0.3.0_x64-setup.exe](https://github.com/Zaiel666/WinCalendar/releases/download/v0.3.0/WinCalendar_v0.3.0_x64-setup.exe)
-- **全部历史版本**：[Releases 页面](https://github.com/Zaiel666/WinCalendar/releases)
+- **GitHub 官方发布页（v0.3.0 正式版，点进去确认后下载）**：
+  👉 https://github.com/Zaiel666/WinCalendar/releases/tag/v0.3.0
 - **系统要求**：Windows 10 / Windows 11（64 位，内置 WebView2 运行环境），安装包仅约 `17.6 MB`，绿色无捆绑，一键安装、支持在系统「已安装的应用」中无痕卸载。
 
 ---
