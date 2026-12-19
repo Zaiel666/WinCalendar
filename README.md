@@ -6,7 +6,7 @@
 
   <p>
     <a href="https://github.com/Zaiel666/WinCalendar/releases/latest">
-      <img src="https://img.shields.io/badge/下载最新版-v1.0.2%20Windows%20x64-00450D?style=for-the-badge" alt="下载最新版 v1.0.2" />
+      <img src="https://img.shields.io/badge/下载最新版-v1.0.3%20Windows%20x64-00450D?style=for-the-badge" alt="下载最新版 v1.0.3" />
     </a>
   </p>
 </div>
@@ -67,6 +67,10 @@
 ---
 
 ## 更新日志
+
+### v1.0.3 正式版 (2026-12-19)
+- **彻底修复升级安装向导中文路径乱码（`os error 123`）Bug**：改用原生 Windows UTF-16 Unicode 注册表 API 读写安装目录、开机自启与卸载信息，彻底根治中文路径变成 `??????` 无法创建目录的问题，并自动修复曾受旧版影响的乱码路径。
+- **安装覆盖写入稳定性加固**：增加旧进程句柄释放重试机制，在线自动升级更稳更顺滑。
 
 ### v1.0.2 正式版 (2026-12-16)
 - **修复跨零点日期与“今日”圆圈不同步 Bug**：后台挂机跨过午夜或睡眠次日唤醒时，自动重算“今日”圆圈并同步翻页选中当天，联动刷新手撕黄历与天气预报。
